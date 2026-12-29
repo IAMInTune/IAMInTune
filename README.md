@@ -19,13 +19,16 @@ I help companies earn customer trust by making security clear, provable, and use
 
 ## Practical guides from my work in security and GRC:
 
+Free to use and adapt. I built these to make security and compliance easier for the next person.
+
 - An [access review tool in Python](https://github.com/IAMInTune/enterprise-access-review) covering AWS, Azure, GCP, Okta, Snowflake and more
 - A [risk assessment case study](https://github.com/IAMInTune/risk-assessment-case-study) for a fictional AI company
 - A [unified control framework](https://github.com/IAMInTune/unified-control-framework) that maps one set of controls to SOC 2, ISO 27001, GDPR, HIPAA and NIST
 - A [60-minute threat modeling exercise](https://github.com/IAMInTune/simple-threat-modeling) that any team can run without security training
 - A [third-party risk framework](https://github.com/IAMInTune/third-party-risk-framework) with a vendor review worksheet
 - An [AI governance guide](https://github.com/IAMInTune/ai-governance-guide) with a use case review template
-- Python for IT automation, as part of my degree at WGU
+
+**Currently learning:** Python for IT automation, as part of my degree at WGU
 
 **Outside of work:** I'm a singer who loves Border Collies, color and design.
 
