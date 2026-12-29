@@ -1,4 +1,4 @@
-# Hi, I'm Katie Greathouse 👋
+# Hi, I'm Katie 👋
 
 **Security and customer trust leader | CISSP**
 
