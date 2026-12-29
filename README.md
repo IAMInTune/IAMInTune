@@ -19,8 +19,8 @@ I help companies earn customer trust by making security clear, provable and usef
 
 ## What I'm working on
 
-- An access review tool in Python covering AWS, Azure, GCP, Okta, Snowflake and more
-- A risk assessment case study for a fictional AI company
+- An [access review tool in Python](https://github.com/IAMInTune/enterprise-access-review) covering AWS, Azure, GCP, Okta, Snowflake and more
+- A [risk assessment case study](https://github.com/IAMInTune/risk-assessment-case-study) for a fictional AI company
 - Python for IT automation, as part of my degree at WGU
 
 **Outside of work:** I'm a singer who loves Border Collies, color and design.
