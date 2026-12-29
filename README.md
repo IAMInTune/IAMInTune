@@ -28,7 +28,7 @@ Free to use and adapt. I built these to make security and compliance easier for 
 - A [third-party risk framework](https://github.com/IAMInTune/third-party-risk-framework) with a vendor review worksheet
 - An [AI governance guide](https://github.com/IAMInTune/ai-governance-guide) with a use case review template
 
-**Currently learning:** Python for IT automation, as part of my degree at WGU
+**Currently learning:** Python and AI for automation, as part of my degree at WGU and in my role.
 
 **Outside of work:** I'm a singer who loves Border Collies, color and design.
 
