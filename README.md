@@ -1,11 +1,28 @@
-- 👋 Hi, I’m @IAMInTune
-- 👀 I’m passionate about cybersecurity 🔒, IAM 🛡️, and data analytics 📊, with a keen interest in blending technology and creativity—particularly through music 🎵, video production 🎥, photography 📸, house painting 🎨, home renovation 🏠, color 🎨, and interior design 🪑
-- 🌱 I’m currently taking a break from the corporate world to advance my cybersecurity and information assurance skills as I pursue my degree.
-- 💞️ I’m looking to collaborate on risk management projects, IAM automation, and creative tech initiatives...even paint colors and design.
-- 📫 How to reach me: Connect with me on [LinkedIn](https://www.linkedin.com/in/kgreat/)
-- 😄 Pronouns: She/Her
-- ⚡ Fun fact: I’m a singer who loves Border Collies and creating harmony in both music and tech!
-<!---
-IAMInTune/IAMInTune is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Hi, I'm Katie Greathouse 👋
+
+**Security and customer trust leader | CISSP**
+
+I help companies earn customer trust by making security clear, provable and useful to the business. I lead Customer Trust at Wordly, and I've worked at Snowflake, dbt Labs and Intuit.
+
+## What I bring
+
+- **Customer trust:** turning security and compliance work into answers customers can rely on
+- **Governance, risk and compliance:** risk registers, control frameworks and AI risk, explained in plain language
+- **Identity and access:** access reviews and practical automation
+- **Business sense:** I also help run a family painting business, so I know what a budget, a deadline and an unhappy customer feel like
+
+## How I lead
+
+- I explain risk in terms people can act on, with a clear owner and next step
+- I build trust across security, legal, sales and engineering
+- I give back through long-time ISC2 chapter leadership
+
+## What I'm working on
+
+- An access review tool in Python covering AWS, Azure, GCP, Okta, Snowflake and more
+- A risk assessment case study for a fictional AI company
+- Python for IT automation, as part of my degree at WGU
+
+**Outside of work:** I'm a singer who loves Border Collies, color and design.
+
+📫 [Connect with me on LinkedIn](https://www.linkedin.com/in/kgreat/) · She/her
