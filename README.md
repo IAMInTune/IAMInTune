@@ -14,10 +14,10 @@ I help companies earn customer trust by making security clear, provable, and use
 ## How I lead
 
 - I explain risk in terms people can act on, with a clear owner and next step
-- I build trust across security, legal, sales and engineering
+- I build relationships across security, IT, legal, sales and engineering
 - I give back through local chapter security events
 
-## What I'm sharing
+## What I'm working on
 
 Free to use and adapt. I built these to make security and compliance easier for the next person.
 
