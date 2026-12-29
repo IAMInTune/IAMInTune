@@ -17,7 +17,7 @@ I help companies earn customer trust by making security clear, provable, and use
 - I build trust across security, legal, sales and engineering
 - I give back through local chapter security events
 
-## What I'm working on:
+## What I'm sharing
 
 Free to use and adapt. I built these to make security and compliance easier for the next person.
 
