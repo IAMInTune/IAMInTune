@@ -2,7 +2,7 @@
 
 **Security and customer trust leader | CISSP**
 
-I help companies earn customer trust by making security clear, provable, and useful to the business. I lead Customer Trust at Wordly, and I've worked at Snowflake, dbt Labs, and Intuit.
+I help companies earn customer trust by making security clear, provable, and useful to the business. I lead Customer Trust at Wordly, and I've worked at Snowflake, Intuit, Chevron, and Synopsys.
 
 ## What I bring
 
