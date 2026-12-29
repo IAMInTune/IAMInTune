@@ -17,7 +17,7 @@ I help companies earn customer trust by making security clear, provable, and use
 - I build trust across security, legal, sales and engineering
 - I give back through local chapter security events
 
-## What I'm working on
+## Practical guides from my work in security and GRC:
 
 - An [access review tool in Python](https://github.com/IAMInTune/enterprise-access-review) covering AWS, Azure, GCP, Okta, Snowflake and more
 - A [risk assessment case study](https://github.com/IAMInTune/risk-assessment-case-study) for a fictional AI company
