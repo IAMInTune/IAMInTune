@@ -15,7 +15,7 @@ I help companies earn customer trust by making security clear, provable, and use
 
 - I explain risk in terms people can act on, with a clear owner and next step
 - I build trust across security, legal, sales and engineering
-- I give back through long-time ISC2 chapter leadership
+- I give back through local chapter security events
 
 ## What I'm working on
 
