@@ -9,7 +9,7 @@ I help companies earn customer trust by making security clear, provable, and use
 - **Customer trust:** turning security and compliance work into answers customers can rely on
 - **Governance, risk and compliance:** risk registers, control frameworks and AI risk, explained in plain language
 - **Identity and access:** access reviews and practical automation
-- **Business sense:** I also advise my family painting business, so I know what a budget, a deadline and an unhappy customer feel like
+- **Business sense:** I also advise my family painting business, so I know what it takes to manage a budget, meet a deadline and earn a customer's trust
 
 ## How I lead
 
