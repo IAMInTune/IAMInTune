@@ -21,6 +21,7 @@ I help companies earn customer trust by making security clear, provable, and use
 
 Free to use and adapt. I built these to make security and compliance easier for the next person.
 
+- A [risk management playbook](https://github.com/IAMInTune/risk-management-playbook) with a guide to building a culture of reporting
 - An [access review tool in Python](https://github.com/IAMInTune/enterprise-access-review) covering AWS, Azure, GCP, Okta, Snowflake and more
 - A [risk assessment case study](https://github.com/IAMInTune/risk-assessment-case-study) for a fictional AI company
 - A [unified control framework](https://github.com/IAMInTune/unified-control-framework) that maps one set of controls to SOC 2, ISO 27001, GDPR, HIPAA and NIST
